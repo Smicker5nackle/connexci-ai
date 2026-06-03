@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960094170800",
+    "project_id": "connexci-ai",
+    "storage_bucket": "connexci-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960094170800:android:2ba428da3a0c79eb09d575",
+        "android_client_info": {
+          "package_name": "com.app.connexciai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwp3zDmxFt32149UOFazjhqdhvKlO2YtU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
